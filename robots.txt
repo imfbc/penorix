@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://penorix.com/sitemap.xml
