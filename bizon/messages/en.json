@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "description": "A global wholesale marketplace. Post what you need, get quotes from suppliers, and trade business to business."
+  },
+  "common": {
+    "signIn": "Log in",
+    "signUp": "Sign up",
+    "signOut": "Log out",
+    "next": "Next",
+    "back": "Back",
+    "optional": "Optional",
+    "language": "Language",
+    "home": "Home",
+    "select": "Select…"
+  },
+  "landing": {
+    "eyebrow": "B2B wholesale marketplace",
+    "title": "Source smarter. Sell wider.",
+    "subtitle": "Buyers post what they need, suppliers send quotes, and both sides trade with verified businesses worldwide.",
+    "ctaPrimary": "Create a free account",
+    "ctaSecondary": "Log in",
+    "ctaHome": "Go to your home",
+    "stepsTitle": "How it works",
+    "steps": {
+      "one": {
+        "title": "Post a request",
+        "body": "Describe the product, quantity, target price and delivery. It is free for buyers."
+      },
+      "two": {
+        "title": "Compare quotes",
+        "body": "Suppliers in the right industry send offers. Compare price, minimum order and lead time side by side."
+      },
+      "three": {
+        "title": "Accept and connect",
+        "body": "Accept one quote and contact details are shared on both sides, with a chat ready to go."
+      }
+    },
+    "trustTitle": "Built on trust",
+    "trustBody": "Verified business badges, activity ratings and reviews appear on every company, so you know who you are dealing with."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Log in to manage your requests and quotes.",
+    "signupTitle": "Create your account",
+    "signupSubtitle": "Join {brand} for free. You will set up your company next.",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least 8 characters.",
+    "submitLogin": "Log in",
+    "submitSignup": "Create account",
+    "google": "Continue with Google",
+    "or": "or",
+    "noAccount": "New to {brand}?",
+    "haveAccount": "Already have an account?",
+    "checkEmailTitle": "Check your email",
+    "checkEmailBody": "We sent a confirmation link to {email}. Open it to finish creating your account.",
+    "notConfigured": "Supabase is not configured yet. Copy .env.example to .env.local and fill in your project keys."
+  },
+  "onboarding": {
+    "title": "Set up your company",
+    "subtitle": "This is your public business profile. It takes about two minutes.",
+    "stepLabel": "Step {current} of {total}",
+    "steps": {
+      "basics": "Basics",
+      "industry": "Industry",
+      "capabilities": "Capabilities",
+      "contact": "Contact"
+    },
+    "basics": {
+      "name": "Company name",
+      "country": "Country",
+      "description": "About your company",
+      "descriptionHint": "What you make or sell, and who you serve.",
+      "website": "Website"
+    },
+    "industry": {
+      "title": "Industries",
+      "hint": "Choose up to {max}. Requests in these industries will be sent to you.",
+      "selected": "{count} of {max} selected",
+      "rolesTitle": "What does your company do?",
+      "rolesHint": "Choose all that apply."
+    },
+    "capabilities": {
+      "sizeTitle": "Company size",
+      "sizeHint": "Self-reported for now. You can verify it later.",
+      "shippingTitle": "Shipping range",
+      "facilityTitle": "Facilities",
+      "termsTitle": "Trade terms"
+    },
+    "contact": {
+      "privacy": "Private. Other companies can see this only after a buyer accepts a quote.",
+      "phone": "Phone",
+      "email": "Contact email",
+      "emailHint": "Defaults to your sign-in email.",
+      "address1": "Address line 1",
+      "address2": "Address line 2",
+      "city": "City",
+      "region": "State / Province",
+      "postal": "Postal code"
+    },
+    "bonus": "You will receive {credits} free credits when you finish. Credits are used to send quotes.",
+    "finish": "Finish setup"
+  },
+  "options": {
+    "role": {
+      "manufacturer": "Manufacturer",
+      "wholesaler": "Wholesaler",
+      "distributor": "Distributor",
+      "importer": "Importer",
+      "exporter": "Exporter",
+      "retailer": "Retailer",
+      "agent": "Agent"
+    },
+    "shipping": {
+      "ship_regional": "Regional",
+      "ship_national": "Nationwide",
+      "ship_international": "International"
+    },
+    "facility": {
+      "warehouse": "Warehouse",
+      "cold_storage": "Cold / frozen storage",
+      "own_factory": "Own factory"
+    },
+    "terms": {
+      "sample_available": "Samples available",
+      "incoterm_exw": "EXW",
+      "incoterm_fob": "FOB",
+      "incoterm_cif": "CIF",
+      "incoterm_ddp": "DDP"
+    },
+    "size": {
+      "scout": { "name": "Scout", "description": "Early-stage or very small business" },
+      "ranger": { "name": "Ranger", "description": "Growing business with steady customers" },
+      "captain": { "name": "Captain", "description": "Established business with a large team and wide reach" },
+      "titan": { "name": "Titan", "description": "Industry leader operating at large scale" }
+    }
+  },
+  "badges": {
+    "verification": {
+      "unverified": "Unverified",
+      "business_verified": "Business Verified",
+      "advanced_verified": "Advanced Verified"
+    },
+    "cohort": {
+      "founding": "Founding member",
+      "pioneer": "Pioneer",
+      "regular": "Member"
+    }
+  },
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome, {company}",
+    "creditsTitle": "Quote credits",
+    "creditsHint": "One credit is used each time you send a quote.",
+    "profileTitle": "Your company",
+    "soonTitle": "Coming next",
+    "soon": {
+      "rfq": "Post a request for quotes",
+      "browse": "Browse buyer requests in your industries",
+      "products": "List your products",
+      "verify": "Get your business verified"
+    }
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "invalid_credentials": "Email or password is incorrect.",
+    "email_not_confirmed": "Please confirm your email first. Check your inbox for the link.",
+    "user_exists": "An account with this email already exists. Try logging in.",
+    "weak_password": "Password is too weak. Use at least 8 characters.",
+    "invalid_email": "Enter a valid email address.",
+    "rate_limited": "Too many attempts. Please wait a moment and try again.",
+    "not_configured": "The service is not configured yet.",
+    "callback": "Sign-in could not be completed. Please try again.",
+    "invalid_name": "Enter your company name (2 to 120 characters).",
+    "invalid_country": "Choose a country.",
+    "invalid_website": "Enter a full web address starting with http:// or https://.",
+    "category_required": "Choose at least one industry.",
+    "too_many_categories": "You chose too many industries.",
+    "invalid_category": "One of the industries is not available. Reload and try again.",
+    "invalid_tag": "One of the options is not valid.",
+    "role_required": "Choose at least one role.",
+    "company_exists": "Your company is already set up.",
+    "not_authenticated": "Your session expired. Please log in again."
+  }
+}
